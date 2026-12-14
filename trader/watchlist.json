@@ -1,0 +1,27 @@
+{
+  "created_by": "trader-scanner",
+  "created_at": "2026-12-14T21:51:44Z",
+  "mode": "daily",
+  "as_of": "2026-12-14 close",
+  "universe": 4,
+  "scanned": 4,
+  "failed": 0,
+  "source": "yahoo",
+  "filters": {
+    "min_price": 5.0,
+    "min_volume": 1000000
+  },
+  "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
+  "hits": [
+    {
+      "symbol": "MSFT",
+      "setups": [
+        "oversold"
+      ],
+      "price": 428.19,
+      "close_date": "2026-12-14",
+      "rsi": 29.1,
+      "volume": 25677099
+    }
+  ]
+}
